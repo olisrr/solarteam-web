@@ -1,0 +1,72 @@
+# Solar Team
+
+> Solar Team es la marca de autoconsumo solar de Konery (Konery Energy S.L.U.), compañía energética de la Región de Murcia fundada y dirigida por Ginés Ángel García. Diseña, instala, legaliza y mantiene instalaciones de placas solares, baterías y puntos de recarga para viviendas, comunidades de vecinos y empresas en la Región de Murcia (Murcia y pedanías, Molina de Segura, Cartagena…).
+
+Datos de contacto: +34 673 680 519 · hola@solarteam.es · estudio gratuito en https://solarteam.es/calculadora-solar/
+Cifras: más de 500 instalaciones, más de 10 años de experiencia, 25 años de garantía en paneles.
+Cada enlace apunta a la versión Markdown de la página; la versión HTML está en la misma URL sin «.md» y con «/» final.
+
+## Servicios y soluciones
+
+- [El sol juega en tu equipo.](https://solarteam.es/index.md): Instalación de placas solares, baterías y puntos de recarga en la Región de Murcia. Estudio gratuito, instalación, legalización y mantenimiento.
+- [Servicios de energía solar en Murcia](https://solarteam.es/servicios.md): Todos nuestros servicios de energía solar en Murcia. Estudio, diseño, instalación de placas, baterías, puntos de recarga, ayudas y mantenimiento, llave en mano.
+- [Instalación de placas solares para tu hogar](https://solarteam.es/placas-solares.md): Instalamos placas solares en viviendas de la Región de Murcia. Estudio de consumo y tejado, montaje, legalización, gestión de ayudas y mantenimiento propio.
+- [Autoconsumo solar para ahorrar generando tu propia energía](https://solarteam.es/autoconsumo-solar.md): Autoconsumo solar en Murcia. Estudiamos tu consumo, diseñamos y montamos la instalación, legalizamos los excedentes y tramitamos las ayudas vigentes.
+- [Diseño de instalación fotovoltaica en Murcia](https://solarteam.es/diseno.md): Diseñamos tu instalación fotovoltaica según tu consumo real, tu cubierta y las sombras. Dimensionamiento sin sobredimensionar, legalización y ahorro estimado.
+- [Mantenimiento de placas solares](https://solarteam.es/mantenimiento.md): Mantenimiento de placas solares en la Región de Murcia. Revisión de cableado, inversor y estructura, limpieza profesional y asistencia técnica con equipo propio.
+- [Instalación de puntos de recarga para coches eléctricos en Murcia](https://solarteam.es/instalacion-puntos-recarga-murcia.md): Instalamos puntos de recarga para coches eléctricos en Murcia. Cargadores para viviendas, garajes comunitarios y empresas, con integración de placas solares.
+- [Ayudas para placas solares en Murcia](https://solarteam.es/tramitar-ayuda.md): Te ayudamos a tramitar las ayudas vigentes para placas solares en Murcia, como deducciones en el IRPF, bonificaciones del IBI e ICIO y la compensación de excedentes.
+- [Sigenergy SigenStor en Murcia](https://solarteam.es/sigenergy.md): Somos instalador oficial de Sigenergy en Murcia. SigenStor integra inversor, batería, cargador de coche eléctrico y gestión de energía en un solo equipo.
+- [Placas solares para tu casa](https://solarteam.es/paneles-solares-para-hogares.md): Instalamos placas solares en viviendas unifamiliares, adosados y chalets de la Región de Murcia. Estudiamos tu tejado, diseñamos la instalación y la legalizamos.
+- [Energía solar para particulares](https://solarteam.es/energia-solar-para-particulares.md): Qué necesitas saber antes de poner placas solares en casa en Murcia, ahorro, cómo pagar la instalación, trámites y por dónde empezar. Sin tecnicismos.
+- [Placas solares para comunidades de vecinos](https://solarteam.es/paneles-solares-para-comunidades.md): Autoconsumo colectivo para comunidades de vecinos en la Región de Murcia. Estudio de la cubierta, reparto de la energía, acuerdo de la junta y legalización.
+- [Placas solares para negocios y pymes](https://solarteam.es/energia-solar-para-negocios.md): Placas solares para comercios, oficinas, hostelería y pymes de la Región de Murcia. Estudiamos tu horario y tus consumos para reducir la factura de tu negocio.
+- [Energía solar para empresas](https://solarteam.es/energia-solar-para-empresas.md): Autoconsumo fotovoltaico para naves industriales y empresas con consumos altos en la Región de Murcia. Estudio de consumo, diseño, legalización y mantenimiento.
+- [Dónde instalamos placas solares](https://solarteam.es/soluciones-de-energia-solar-en-espana.md): Instalamos placas solares en la Región de Murcia, en Murcia capital, Molina de Segura, Cartagena y el resto de municipios. Consulta las zonas y los proyectos.
+- [Deducciones IRPF 2026 en Murcia](https://solarteam.es/deducciones-irpf-placas-solares-murcia-2026.md): Deducciones en la renta 2026 en la Región de Murcia por placas solares (hasta 7.000 €) y puntos de recarga (hasta 4.000 €): porcentajes, requisitos y ejemplos.
+- [Preguntas frecuentes sobre placas solares en Murcia](https://solarteam.es/preguntas-frecuentes-placas-solares-murcia.md): Respuestas claras sobre placas solares en Murcia: coste, ahorro, cuántas placas, baterías, excedentes, licencias, ayudas, IRPF, mantenimiento y garantías.
+
+## Zonas
+
+- [Instalador de placas solares en Murcia](https://solarteam.es/instalacion-de-placas-solares-en-murcia.md): Instaladores de placas solares en Murcia capital y pedanías. Equipo local, +500 instalaciones, con legalización, gestión de ayudas y mantenimiento propio.
+- [Placas solares en Cartagena](https://solarteam.es/placas-solares-cartagena.md): Instalación de placas solares en Cartagena y su litoral: estudio gratuito, equipos para ambiente marino, legalización, ayudas y mantenimiento en la Región.
+- [Placas solares en Molina de Segura](https://solarteam.es/placas-solares-molina-de-segura.md): Instalación de placas solares en Molina de Segura y sus urbanizaciones: estudio gratuito, legalización, ayudas y mantenimiento. Equipo local de Murcia.
+
+## Quiénes somos
+
+- [Contacto de Solar Team en Murcia](https://solarteam.es/contacto.md): Teléfono, correo y dirección de Solar Team en Murcia. Te atendemos para estudios de placas solares, baterías, puntos de recarga y mantenimiento en la Región.
+- [Sobre Solar Team](https://solarteam.es/sobre-solarteam.md): Solar Team nace de la experiencia de Konery, compañía energética de la Región de Murcia. Más de 500 instalaciones y más de 10 años en autoconsumo solar.
+- [Ginés Ángel García](https://solarteam.es/gines-angel-garcia.md): Ginés Ángel García es ingeniero industrial, CEO y fundador de Konery, la compañía energética murciana de la que nace Solar Team, y presidente de A3E.
+- [Konery y Solar Team, el mismo equipo](https://solarteam.es/konery-solar-team.md): Solar Team es la marca de autoconsumo solar de Konery, compañía energética de Murcia fundada por Ginés Ángel García. Te contamos cómo se relacionan.
+
+## Proyectos reales
+
+- [La casa de Emi y Leandro](https://solarteam.es/proyectos/casa-emi-y-leandro.md): Autoconsumo en una vivienda adosada de la Región de Murcia: 8 paneles, 4,60 kWp e inversor Huawei. Unos 5.638 kWh al año y un 79 % de ahorro en luz.
+
+## Artículos
+
+- [¿Batería o compensación de excedentes? La respuesta de Ginés Ángel García](https://solarteam.es/gines-responde-bateria-o-compensacion-de-excedentes.md): Compensación simplificada, batería virtual o batería física: cómo funciona cada opción, a quién conviene y qué comparar antes de decidir. Responde Ginés.
+- [¿Cuántas placas solares necesita una vivienda en Murcia? Responde Ginés Ángel García](https://solarteam.es/gines-responde-cuantas-placas-solares-necesita-una-vivienda-en-murcia.md): Cuántas placas solares necesita una vivienda en Murcia según su consumo: cálculo paso a paso, ejemplo orientativo, espacio en tejado y efecto de la batería.
+- [Errores que vemos al dimensionar instalaciones solares (y cómo evitarlos)](https://solarteam.es/errores-al-dimensionar-instalaciones-solares.md): Errores habituales al dimensionar placas solares en casa y cómo evitarlos: consumo, sombras, inversor, batería, modalidad de autoconsumo y legalización.
+- [¿Merece la pena instalar placas solares en Valencia en 2026?](https://solarteam.es/placas-solares-valencia-rentabilidad.md): Si instalar placas solares en Valencia merece la pena en 2026, qué factores influyen en el ahorro y cómo valorar la rentabilidad de tu vivienda o negocio.
+- [Puntos calientes en placas solares, qué son y cómo se detectan](https://solarteam.es/puntos-calientes-en-placas-solares-el-enemigo-invisible-de-tu-tejado.md): Qué son los puntos calientes en placas solares, por qué aparecen, qué riesgos tienen para tu hogar y por qué el mantenimiento anual evita averías costosas.
+- [Eficiencia energética en el hogar y la Directiva EPBD 2024](https://solarteam.es/eficiencia-energetica-hogar-directiva-epbd-2024.md): Qué cambia la Directiva EPBD 2024 en la eficiencia energética en el hogar y por qué las placas solares y la aerotermia suben el valor de tu casa.
+- [Mantenimiento de placas solares en casa, qué revisar y cada cuánto](https://solarteam.es/mantenimiento-de-placas-solares-en-casa-que-revisar-y-cada-cuanto.md): Qué incluye el mantenimiento de placas solares en casa, qué puedes revisar tú, cada cuánto hacerlo y cuándo conviene llamar a un profesional.
+- [7 mitos sobre las placas solares](https://solarteam.es/mitos-placas-solares.md): Los mitos sobre las placas solares que más se repiten y lo que dicen la normativa y la técnica sobre el autoconsumo en casa.
+- [Placas solares en una comunidad de vecinos, qué se necesita](https://solarteam.es/placas-solares-comunidad-vecinos.md): Cuándo puede una comunidad de vecinos instalar placas solares, qué mayoría necesita en la junta y cómo funciona el autoconsumo colectivo entre vecinos.
+- [Medidas anticrisis 2026 y deducciones para placas solares](https://solarteam.es/medidas-anticrisis-placas-solares-2026.md): En qué consiste el plan anticrisis de 2026, con la rebaja del IVA de la luz al 10 % y nuevas deducciones en el IRPF por instalar placas solares en casa.
+
+## Para agentes
+
+- [Servidor MCP](https://solarteam.es/mcp): herramientas buscar_informacion, estimar_paneles, datos_contacto y solicitar_estudio (esta última solo con confirmación expresa de la persona). Transporte HTTP streamable.
+- [Preguntas en lenguaje natural](https://solarteam.es/ask?query=placas%20solares%20en%20Molina%20de%20Segura): devuelve páginas y respuestas en formato schema.org.
+- [Índice del contenido en JSON](https://solarteam.es/api/indice.json): todas las páginas con resumen, texto, preguntas frecuentes y fecha de actualización.
+- [Ficha de la empresa en JSON](https://solarteam.es/api/empresa.json)
+- [Solicitud de estudio](https://solarteam.es/api/estudio): POST JSON con nombre, telefono, email y acepta_privacidad.
+
+## Optional
+
+- [Todo el contenido en un solo archivo](https://solarteam.es/llms-full.txt)
+- [Política de privacidad](https://solarteam.es/politica-de-privacidad.md): Política de privacidad de solarteam.es. Quién trata tus datos (KONERY ENERGY, S.L.U.), con qué finalidad, durante cuánto tiempo y cómo ejercer tus derechos.
+- [Política de cookies](https://solarteam.es/politica-de-cookies.md): Política de cookies de solarteam.es. Qué son las cookies, qué tipos utiliza esta web, cómo gestionar tu consentimiento y cómo desactivarlas en tu navegador.
+- [Aviso legal](https://solarteam.es/condiciones-del-servicio.md): Aviso legal de solarteam.es. Datos del titular, KONERY ENERGY, S.L.U., condiciones de uso del sitio web, propiedad intelectual y legislación aplicable.

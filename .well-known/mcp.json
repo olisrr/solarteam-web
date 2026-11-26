@@ -1,0 +1,10 @@
+{
+  "name": "solarteam",
+  "title": "Solar Team · placas solares en la Región de Murcia",
+  "description": "Servidor MCP de Solar Team (marca de autoconsumo de Konery). Busca en solarteam.es, estima paneles y, con confirmación de la persona, solicita un estudio gratuito.",
+  "url": "https://solarteam.es/mcp",
+  "transport": "streamable-http",
+  "tools": ["buscar_informacion", "estimar_paneles", "datos_contacto", "solicitar_estudio"],
+  "contact": "hola@solarteam.es",
+  "documentation": "https://solarteam.es/llms.txt"
+}

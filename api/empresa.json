@@ -1,0 +1,141 @@
+{
+  "nombre": "Solar Team",
+  "descripcion": "Instalador de placas solares, baterías y puntos de recarga para viviendas, comunidades y empresas en la Región de Murcia. Marca de autoconsumo de Konery (Konery Energy S.L.U.), fundada y dirigida por Ginés Ángel García.",
+  "web": "https://solarteam.es/",
+  "telefono": "+34 673 680 519",
+  "email": "hola@solarteam.es",
+  "direccion": "Calle José Manuel Sánchez Pedreño, 1, planta 7, Edificio Plazarte, 30009 Murcia",
+  "zona": [
+    "Murcia y pedanías",
+    "Molina de Segura",
+    "Cartagena",
+    "resto de la Región de Murcia"
+  ],
+  "servicios": [
+    {
+      "nombre": "Placas solares para viviendas",
+      "url": "https://solarteam.es/paneles-solares-para-hogares/"
+    },
+    {
+      "nombre": "Autoconsumo para comunidades de vecinos",
+      "url": "https://solarteam.es/paneles-solares-para-comunidades/"
+    },
+    {
+      "nombre": "Energía solar para negocios",
+      "url": "https://solarteam.es/energia-solar-para-negocios/"
+    },
+    {
+      "nombre": "Energía solar para empresas",
+      "url": "https://solarteam.es/energia-solar-para-empresas/"
+    },
+    {
+      "nombre": "Baterías y sistemas Sigenergy",
+      "url": "https://solarteam.es/sigenergy/"
+    },
+    {
+      "nombre": "Puntos de recarga de coche eléctrico",
+      "url": "https://solarteam.es/instalacion-puntos-recarga-murcia/"
+    },
+    {
+      "nombre": "Mantenimiento de placas solares",
+      "url": "https://solarteam.es/mantenimiento/"
+    },
+    {
+      "nombre": "Tramitación de ayudas y deducciones",
+      "url": "https://solarteam.es/tramitar-ayuda/"
+    }
+  ],
+  "cifras": {
+    "instalaciones": "+500",
+    "anos_experiencia": "+10",
+    "garantia_paneles_anos": 25
+  },
+  "estudio_gratuito": {
+    "web": "https://solarteam.es/calculadora-solar/",
+    "api": "https://solarteam.es/api/estudio",
+    "mcp": "https://solarteam.es/mcp"
+  },
+  "agentes": {
+    "indice": "https://solarteam.es/api/indice.json",
+    "preguntas": "https://solarteam.es/ask?query=",
+    "mcp": "https://solarteam.es/mcp",
+    "llms": "https://solarteam.es/llms.txt"
+  },
+  "schema_org": [
+    {
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://solarteam.es/#organization",
+      "name": "Solar Team",
+      "alternateName": "Solar Team | Powered by Konery",
+      "url": "https://solarteam.es/",
+      "logo": "https://solarteam.es/brand/solarteam-logo.png",
+      "image": "https://solarteam.es/img/instaladores-tejado-vivienda.jpg",
+      "email": "hola@solarteam.es",
+      "telephone": "+34 673 680 519",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+34 673 680 519",
+        "email": "hola@solarteam.es",
+        "contactType": "customer service",
+        "areaServed": "ES-MU",
+        "availableLanguage": "es"
+      },
+      "hasMap": "https://www.openstreetmap.org/search?query=Calle%20Jos%C3%A9%20Manuel%20S%C3%A1nchez%20Pedre%C3%B1o%201%2C%2030009%20Murcia",
+      "slogan": "El sol juega en tu equipo",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Calle José Manuel Sánchez Pedreño, 1, Planta 7, Edificio Plazarte",
+        "postalCode": "30009",
+        "addressLocality": "Murcia",
+        "addressRegion": "Región de Murcia",
+        "addressCountry": "ES"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Región de Murcia"
+      },
+      "knowsAbout": [
+        "Autoconsumo fotovoltaico",
+        "Placas solares",
+        "Baterías domésticas",
+        "Puntos de recarga de vehículo eléctrico",
+        "Mantenimiento de instalaciones solares"
+      ],
+      "parentOrganization": {
+        "@id": "https://konery.com/#organization"
+      },
+      "founder": {
+        "@id": "https://solarteam.es/gines-angel-garcia/#person"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://konery.com/#organization",
+      "name": "Konery",
+      "legalName": "Konery Energy S.L.U.",
+      "url": "https://konery.com/",
+      "sameAs": [
+        "https://www.linkedin.com/company/konery/"
+      ],
+      "founder": {
+        "@id": "https://solarteam.es/gines-angel-garcia/#person"
+      },
+      "subOrganization": {
+        "@id": "https://solarteam.es/#organization"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://solarteam.es/#website",
+      "url": "https://solarteam.es/",
+      "name": "Solar Team",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://solarteam.es/#organization"
+      }
+    }
+  ]
+}
