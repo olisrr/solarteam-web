@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Solar Team · opciones de diseño</title>
+<link rel="icon" href="/solarteam-web/favicon.webp">
+<style>
+@font-face{font-family:"TT Norms Pro";src:url(/solarteam-web/opciones/fuentes/tt-norms-pro-500.woff) format("woff");font-weight:500}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#ecebe6;color:#1b1475;font:15px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:16px 28px;flex-wrap:wrap;padding:14px 20px;background:#fff;border-bottom:1px solid #dcdad0}
+header h1{font:500 22px "TT Norms Pro",sans-serif;margin:0;letter-spacing:-.01em}
+header img{height:22px;width:auto}
+.selector{display:flex;background:#f1f1f5;border-radius:999px;padding:4px}
+.selector button{border:0;background:none;font:600 14px -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1b1475;padding:8px 16px;border-radius:999px;cursor:pointer}
+.selector button[aria-pressed=true]{background:#1b1475;color:#fff}
+.nota{margin-left:auto;color:#55536a;font-size:13.5px}
+main{flex:1;display:grid;grid-template-columns:repeat(4,minmax(280px,1fr));gap:14px;padding:14px;overflow-x:auto}
+.col{display:flex;flex-direction:column;background:#fff;border-radius:14px;border:1px solid #dcdad0;overflow:hidden;min-height:0}
+.col__cab{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid #ecebe6}
+.col__cab h2{margin:0;font:500 17px "TT Norms Pro",sans-serif}
+.col__cab p{margin:2px 0 0;font-size:13px;color:#55536a}
+.col__cab a{flex:none;font-weight:600;font-size:13.5px;color:#4156de;white-space:nowrap}
+.marco{position:relative;flex:1;overflow:hidden;min-height:420px}
+.marco iframe{position:absolute;top:0;left:0;width:1440px;border:0;transform-origin:0 0}
+</style>
+</head>
+<body>
+<header>
+  <img src="img/logo-azul.webp" width="440" height="68" alt="Solar Team">
+  <h1>Opciones de diseño</h1>
+  <div class="selector" role="group" aria-label="Página">
+    <button id="ver-inicio" aria-pressed="true" data-p="inicio">Inicio</button>
+    <button id="ver-interior" aria-pressed="false" data-p="interior">Placas para hogares</button>
+  </div>
+  <p class="nota">Cada columna es la web a 1440 px reducida. Desplázate dentro de cada una o ábrela entera.</p>
+</header>
+<main id="cols"></main>
+<script>
+{
+  const OPCIONES = [
+    { id: 'actual', nombre: 'Actual', desc: 'Web rehecha en Astro', inicio: 'https://olisrr.github.io/solarteam-web/', interior: 'https://olisrr.github.io/solarteam-web/paneles-solares-para-hogares/' },
+    { id: 'a', nombre: 'Opción 1', desc: 'Blanco claro, titulares enormes', inicio: 'a/', interior: 'a/hogares.html' },
+    { id: 'b', nombre: 'Opción 2', desc: 'Azul noche, fotos a sangre', inicio: 'b/', interior: 'b/hogares.html' },
+    { id: 'd', nombre: 'Opción 3', desc: 'Cartel azul y cian, retícula', inicio: 'd/', interior: 'd/hogares.html' },
+  ];
+  const cols = document.getElementById('cols');
+  let pagina = new URLSearchParams(location.search).get('p') === 'interior' ? 'interior' : 'inicio';
+  function pintar() {
+    cols.innerHTML = OPCIONES.map(o => `
+      <section class="col">
+        <div class="col__cab"><div><h2>${o.nombre}</h2><p>${o.desc}</p></div><a href="${o[pagina]}" target="_blank" rel="noopener">Abrir ↗</a></div>
+        <div class="marco"><iframe src="${o[pagina]}" title="${o.nombre}" loading="lazy"></iframe></div>
+      </section>`).join('');
+    document.querySelectorAll('.selector button').forEach(b => b.setAttribute('aria-pressed', b.dataset.p === pagina));
+    escalar();
+  }
+  function escalar() {
+    document.querySelectorAll('.marco').forEach(m => {
+      const f = m.querySelector('iframe'), k = m.clientWidth / 1440;
+      f.style.transform = `scale(${k})`;
+      f.style.height = (m.clientHeight / k) + 'px';
+    });
+  }
+  const ro = new ResizeObserver(escalar);
+  ro.observe(cols);
+  document.querySelectorAll('.selector button').forEach(b => b.addEventListener('click', () => {
+    pagina = b.dataset.p;
+    history.replaceState(null, '', pagina === 'interior' ? '?p=interior' : location.pathname);
+    pintar();
+  }));
+  pintar();
+}
+</script>
+</body>
+</html>

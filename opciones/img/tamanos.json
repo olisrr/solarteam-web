@@ -1,0 +1,423 @@
+{
+ "clientes-con-instalador": {
+  "ancho": 640,
+  "alto": 427,
+  "anchos": [
+   400,
+   640
+  ]
+ },
+ "cubierta-autoconsumo-colectivo": {
+  "ancho": 1800,
+  "alto": 900,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "cubierta-fotovoltaica-konery": {
+  "ancho": 1575,
+  "alto": 1049,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280,
+   1575
+  ]
+ },
+ "cubierta-industrial-murcia": {
+  "ancho": 1800,
+  "alto": 1350,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "cubierta-industrial-santomera": {
+  "ancho": 1800,
+  "alto": 1350,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "cubierta-plana-paneles": {
+  "ancho": 1197,
+  "alto": 825,
+  "anchos": [
+   400,
+   640,
+   960,
+   1197
+  ]
+ },
+ "cubierta-santomera-konery": {
+  "ancho": 1800,
+  "alto": 790,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "edificio-placas-solares": {
+  "ancho": 1776,
+  "alto": 869,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "emi-leandro-fachada": {
+  "ancho": 640,
+  "alto": 480,
+  "anchos": [
+   400,
+   640
+  ]
+ },
+ "emi-leandro-vista-aerea": {
+  "ancho": 1000,
+  "alto": 750,
+  "anchos": [
+   400,
+   640,
+   960
+  ]
+ },
+ "equipo-konery-planta": {
+  "ancho": 853,
+  "alto": 853,
+  "anchos": [
+   400,
+   640,
+   853
+  ]
+ },
+ "equipo-tejado-vivienda-murcia": {
+  "ancho": 640,
+  "alto": 427,
+  "anchos": [
+   400,
+   640
+  ]
+ },
+ "familia-vivienda-solar": {
+  "ancho": 1332,
+  "alto": 1387,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280
+  ]
+ },
+ "gines-angel-garcia": {
+  "ancho": 595,
+  "alto": 595,
+  "anchos": [
+   400,
+   595
+  ]
+ },
+ "instalacion-paneles-tejado-teja": {
+  "ancho": 640,
+  "alto": 427,
+  "anchos": [
+   400,
+   640
+  ]
+ },
+ "instalador-comunidad-vecinos": {
+  "ancho": 1800,
+  "alto": 900,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "instalador-fijando-estructura": {
+  "ancho": 640,
+  "alto": 427,
+  "anchos": [
+   400,
+   640
+  ]
+ },
+ "instalador-konery-paneles": {
+  "ancho": 900,
+  "alto": 900,
+  "anchos": [
+   400,
+   640,
+   900
+  ]
+ },
+ "instalador-solar-team-atornillando": {
+  "ancho": 1800,
+  "alto": 1200,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "instalador-solar-team-tejado": {
+  "ancho": 1124,
+  "alto": 749,
+  "anchos": [
+   400,
+   640,
+   960,
+   1124
+  ]
+ },
+ "instalador-tejado-ciudad": {
+  "ancho": 1202,
+  "alto": 629,
+  "anchos": [
+   400,
+   640,
+   960,
+   1202
+  ]
+ },
+ "instaladores-konery-cubierta": {
+  "ancho": 900,
+  "alto": 900,
+  "anchos": [
+   400,
+   640,
+   900
+  ]
+ },
+ "instaladores-tejado-vivienda": {
+  "ancho": 640,
+  "alto": 427,
+  "anchos": [
+   400,
+   640
+  ]
+ },
+ "mantenimiento-dron-murcia": {
+  "ancho": 1200,
+  "alto": 896,
+  "anchos": [
+   400,
+   640,
+   960,
+   1200
+  ]
+ },
+ "mantenimiento-placas-solares": {
+  "ancho": 1800,
+  "alto": 764,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "montaje-estructura-paneles": {
+  "ancho": 640,
+  "alto": 427,
+  "anchos": [
+   400,
+   640
+  ]
+ },
+ "nave-placas-solares-konery": {
+  "ancho": 1800,
+  "alto": 1284,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "operario-konery-cuadro": {
+  "ancho": 1507,
+  "alto": 1044,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280,
+   1507
+  ]
+ },
+ "panel-solar-team-montaje": {
+  "ancho": 1800,
+  "alto": 1200,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "planta-santomera-dron": {
+  "ancho": 1800,
+  "alto": 1350,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "produccion-fotovoltaica-konery": {
+  "ancho": 1024,
+  "alto": 683,
+  "anchos": [
+   400,
+   640,
+   960
+  ]
+ },
+ "puntos-calientes-vivienda": {
+  "ancho": 1024,
+  "alto": 1024,
+  "anchos": [
+   400,
+   640,
+   960
+  ]
+ },
+ "revision-estudio-con-clientes": {
+  "ancho": 640,
+  "alto": 427,
+  "anchos": [
+   400,
+   640
+  ]
+ },
+ "sigenergy-bateria-coche-electrico": {
+  "ancho": 1400,
+  "alto": 640,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280
+  ]
+ },
+ "sigenergy-cargador-bateria": {
+  "ancho": 1400,
+  "alto": 640,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280
+  ]
+ },
+ "sigenergy-sigenstor": {
+  "ancho": 1536,
+  "alto": 351,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280,
+   1536
+  ]
+ },
+ "tecnico-casco-konery": {
+  "ancho": 1800,
+  "alto": 900,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "tecnico-konery-arnes": {
+  "ancho": 965,
+  "alto": 1361,
+  "anchos": [
+   400,
+   640,
+   960
+  ]
+ },
+ "tecnico-konery-baterias": {
+  "ancho": 1542,
+  "alto": 1046,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280,
+   1542
+  ]
+ },
+ "tejados-placas-solares-barrio": {
+  "ancho": 964,
+  "alto": 627,
+  "anchos": [
+   400,
+   640,
+   960
+  ]
+ },
+ "termografia-punto-caliente": {
+  "ancho": 1800,
+  "alto": 1350,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "vivienda-placas-solares-aerea": {
+  "ancho": 1800,
+  "alto": 1199,
+  "anchos": [
+   400,
+   640,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "familia-recorte": {
+  "ancho": 940,
+  "alto": 967,
+  "anchos": [
+   400,
+   640,
+   940
+  ]
+ }
+}
